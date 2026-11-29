@@ -1,0 +1,3 @@
+*.app
+tasks/
+.DS_Store
