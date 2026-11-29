@@ -1,4 +1,4 @@
-# Kubebar
+# Kubenub
 
 A macOS menu bar app that shows your current Kubernetes context and lets you switch it.
 
@@ -14,7 +14,7 @@ A macOS menu bar app that shows your current Kubernetes context and lets you swi
 
 ```sh
 ./build.sh
-open Kubebar.app
+open Kubenub.app
 ```
 
 ## Self-check
@@ -23,5 +23,5 @@ Switches context and back against a copy of your kubeconfig. It refuses to run u
 
 ```sh
 cp ~/.kube/config /tmp/kubeconfig-copy
-KUBECONFIG=/tmp/kubeconfig-copy Kubebar.app/Contents/MacOS/Kubebar --self-check
+KUBECONFIG=/tmp/kubeconfig-copy Kubenub.app/Contents/MacOS/Kubenub --self-check
 ```
